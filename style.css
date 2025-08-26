@@ -1,0 +1,80 @@
+body {
+  font-family: Arial, sans-serif;
+  background-color: hsla(25, 37%, 49%, 0.826);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  transition: 0.3s ease;
+}
+
+.box {
+  background:   hsla(25, 79%, 75%, 0.705);
+  padding: 20px;
+  border-radius: 20px;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.793);
+  width: 300px;
+  text-align: center;
+  color: black;
+  transition: 0.3s ease;
+}
+
+h2 {
+  margin-bottom: 15px;
+}
+
+input {
+  width: 90%;
+  padding: 10px;
+  margin: 8px 0;
+  border: 1px solid #ccc;
+  border-radius: 10px;
+}
+
+button {
+  width: 95%;
+  padding: 10px;
+  margin: 10px 0;
+  border: none;
+  border-radius: 10px;
+  background-color: hsla(25, 37%, 49%, 0.826);
+  color: white;
+  cursor: pointer;
+}
+
+#note {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+.parent-box {
+  border: 1px solid #333;
+  margin-top: 20px;
+  padding: 10px;
+  transition: 0.3s ease;
+    border-radius: 20px;
+  border-radius: 20px;
+
+}
+
+.dark {
+  background-color: #000000;
+}
+
+.dark .box {
+  background-color: #333;
+  color: white;
+
+}
+
+.dark .parent-box {
+  border: 1px solid rgb(214, 203, 203);
+  color: white;
+  border-radius: 20px;
+}
+
+.dark button {
+  background-color: #4d4a49; /* Lighter mocha in dark mode */
+  color: #ffffff;
+}
+
